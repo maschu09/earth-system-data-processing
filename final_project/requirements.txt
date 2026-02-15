@@ -1,0 +1,6 @@
+streamlit>=1.30
+pandas>=2.0
+requests>=2.31
+folium>=0.15
+pyarrow>=14.0
+streamlit-folium>=0.18

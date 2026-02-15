@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw downloaded zip files
+data/raw/dwd_rr_hist/
+
+# Cached DWD index
+data/cache/index/
+
+# Parsed RR parquet files
+data/cache/rr_parquet/
+
+# Generated outputs (maps, html, etc.)
+outputs/
+
+# OS files
+.DS_Store
